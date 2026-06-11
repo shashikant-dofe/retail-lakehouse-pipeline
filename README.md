@@ -15,6 +15,8 @@ Gold Layer    →  Aggregated business metrics
 ---
 
 ## 📁 Project Structure
+
+```
 retail-lakehouse-pipeline/
 ├── app/
 │   ├── retail_bronze.py        # Ingest raw CSV → Bronze parquet
@@ -25,6 +27,7 @@ retail-lakehouse-pipeline/
 ├── generate_raw_data.py        # Generates 1M synthetic dirty records
 ├── docker-compose.yml          # Spark cluster (1 master + 2 workers)
 └── README.md
+```
 ---
 
 ## ⚙️ Tech Stack
